@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.zip
+*.log
+.DS_Store
+.env
+.vscode/
+.idea/
+web-ext-artifacts/
+coverage/

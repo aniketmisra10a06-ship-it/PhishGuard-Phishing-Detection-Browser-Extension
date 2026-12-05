@@ -1,0 +1,24 @@
+{
+  "name": "phishguard",
+  "version": "0.1.0",
+  "description": "Phishing detection browser extension (Chrome & Firefox, Manifest V3): lookalike domains, redirect chains and page-behaviour analysis.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "lint": "eslint .",
+    "icons": "node scripts/generate-icons.js",
+    "build": "node scripts/build.js",
+    "package": "node scripts/build.js --zip",
+    "check": "npm run lint && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "eslint": "^9.15.0",
+    "globals": "^15.12.0"
+  }
+}

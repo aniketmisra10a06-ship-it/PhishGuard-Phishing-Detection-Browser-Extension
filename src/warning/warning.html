@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dangerous site blocked – PhishGuard</title>
+  <link rel="stylesheet" href="warning.css">
+</head>
+<body>
+  <main>
+    <div class="shield" aria-hidden="true">🛑</div>
+    <h1>Deceptive site blocked</h1>
+    <p class="lead">PhishGuard stopped this page from loading because it is very likely a phishing attempt — a fake site built to steal your passwords or payment details.</p>
+
+    <div class="target">
+      <span class="k">Blocked address</span>
+      <code id="url"></code>
+    </div>
+
+    <h2>What we found</h2>
+    <ul id="signals"></ul>
+
+    <div class="buttons">
+      <button id="back" class="primary">Take me to safety</button>
+    </div>
+
+    <details>
+      <summary>I understand the risk — let me continue</summary>
+      <label class="check"><input type="checkbox" id="always"> Always trust this site (adds it to your allow-list)</label>
+      <button id="proceed" class="danger">Continue anyway</button>
+    </details>
+  </main>
+  <script type="module" src="warning.js"></script>
+</body>
+</html>

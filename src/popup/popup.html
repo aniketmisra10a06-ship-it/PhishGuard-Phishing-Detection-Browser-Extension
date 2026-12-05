@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhishGuard</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon32.png" alt="" width="24" height="24">
+    <strong>PhishGuard</strong>
+    <a id="open-options" href="#" title="Settings">Settings</a>
+  </header>
+
+  <main>
+    <section id="verdict" class="verdict unknown">
+      <div id="verdict-label" class="label">Analysing…</div>
+      <div id="verdict-host" class="host"></div>
+      <div class="score" id="score-wrap" hidden>
+        <div class="bar"><div id="score-bar"></div></div>
+        <span id="score-text"></span>
+      </div>
+    </section>
+
+    <section id="signals-section" hidden>
+      <h2>Why</h2>
+      <ul id="signals"></ul>
+    </section>
+
+    <section id="chain-section" hidden>
+      <h2>Redirect chain</h2>
+      <ol id="chain"></ol>
+    </section>
+
+    <p id="note" class="note" hidden></p>
+
+    <div class="actions">
+      <button id="trust" hidden>Trust this site</button>
+      <button id="untrust" hidden>Remove trust</button>
+    </div>
+  </main>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhishGuard settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1>PhishGuard settings</h1>
+    <p class="muted">Everything runs on your device. No URLs, page contents or browsing history ever leave your browser.</p>
+
+    <fieldset>
+      <label class="row"><input type="checkbox" id="enabled"> <span><b>Protection enabled</b></span></label>
+      <label class="row"><input type="checkbox" id="blockDangerous"> <span><b>Block dangerous pages</b><br><small>Show a full-page warning before a high-risk site can load.</small></span></label>
+      <label class="row"><input type="checkbox" id="pageAnalysis"> <span><b>Analyse page contents</b><br><small>Inspect forms, links and frames after load (password posted to another site, hidden iframes, fake CAPTCHAs…).</small></span></label>
+      <label class="row"><input type="checkbox" id="showBanner"> <span><b>Show warning banner on suspicious pages</b></span></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Sensitivity</legend>
+      <label class="row"><input type="radio" name="sensitivity" value="relaxed"> <span><b>Relaxed</b> – fewest warnings</span></label>
+      <label class="row"><input type="radio" name="sensitivity" value="balanced"> <span><b>Balanced</b> – recommended</span></label>
+      <label class="row"><input type="radio" name="sensitivity" value="strict"> <span><b>Strict</b> – warn early, expect some false alarms</span></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Protected domains</legend>
+      <p class="muted">Sites you care about (your bank, employer). PhishGuard will flag look-alikes of these, one per line, e.g. <code>mybank.com</code>.</p>
+      <textarea id="protectedDomains" rows="4" spellcheck="false"></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>Trusted sites</legend>
+      <p class="muted">Never analysed or blocked. One registrable domain per line.</p>
+      <textarea id="allowlist" rows="4" spellcheck="false"></textarea>
+    </fieldset>
+
+    <div class="actions">
+      <button id="save" class="primary">Save</button>
+      <span id="status" role="status"></span>
+    </div>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>
