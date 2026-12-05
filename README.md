@@ -1,5 +1,8 @@
 # 🛡️ PhishGuard
 
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/f2e999de-2f94-498f-aa71-aa5c287511c2" />
+
+
 [![CI](https://github.com/YOUR-USERNAME/phishguard/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR-USERNAME/phishguard/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-green)
